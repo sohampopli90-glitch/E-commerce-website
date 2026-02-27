@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description"
+        content="NeoCommerce — Discover premium products curated for the modern lifestyle. Shop headphones, smartwatches, accessories, and more." />
+    <title>NeoCommerce | Premium Modern Store</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Syne:wght@700;800&display=swap"
+        rel="stylesheet" />
+</head>
+
+<body>
+
+    <!-- ==================== NAVBAR ==================== -->
+    <nav class="navbar" id="navbar" role="navigation" aria-label="Main navigation">
+        <div class="nav-container">
+            <a href="#" class="nav-logo" aria-label="NeoCommerce Home">
+                <span class="logo-icon">◈</span>
+                <span class="logo-text">NeoCommerce</span>
+            </a>
+
+            <ul class="nav-links" role="list">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#products" class="nav-link">Products</a></li>
+                <li><a href="#features" class="nav-link">Features</a></li>
+                <li><a href="#footer" class="nav-link">Contact</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode" title="Toggle theme">
+                    <span class="theme-icon sun">☀️</span>
+                    <span class="theme-icon moon">🌙</span>
+                </button>
+
+                <button class="cart-btn" id="cartBtn" aria-label="Open shopping cart">
+                    <svg class="cart-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                        aria-hidden="true">
+                        <circle cx="9" cy="21" r="1" />
+                        <circle cx="20" cy="21" r="1" />
+                        <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6" />
+                    </svg>
+                    <span class="cart-badge" id="cartBadge" aria-live="polite">0</span>
+                </button>
+
+                <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle mobile menu"
+                    aria-expanded="false">
+                    <span class="hamburger-line"></span>
+                    <span class="hamburger-line"></span>
+                    <span class="hamburger-line"></span>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile menu -->
+        <div class="mobile-menu" id="mobileMenu" role="menu">
+            <a href="#home" class="mobile-link" role="menuitem">Home</a>
+            <a href="#products" class="mobile-link" role="menuitem">Products</a>
+            <a href="#features" class="mobile-link" role="menuitem">Features</a>
+            <a href="#footer" class="mobile-link" role="menuitem">Contact</a>
+        </div>
+    </nav>
+
+    <!-- ==================== HERO ==================== -->
+    <section class="hero" id="home" aria-label="Hero section">
+        <div class="hero-bg-shapes" aria-hidden="true">
+            <div class="shape shape-1"></div>
+            <div class="shape shape-2"></div>
+            <div class="shape shape-3"></div>
+        </div>
+
+        <div class="hero-container">
+            <div class="hero-content">
+                <div class="hero-badge">
+                    <span class="badge-dot"></span>
+                    New Collection 2026
+                </div>
+                <h1 class="hero-title">
+                    Shop <span class="gradient-text">Smarter.</span><br />
+                    Live <span class="gradient-text">Better.</span>
+                </h1>
+                <p class="hero-tagline">
+                    Curated premium products for the modern lifestyle.<br />
+                    Quality you can feel, prices you'll love.
+                </p>
+                <div class="hero-actions">
+                    <a href="#products" class="btn btn-primary" id="shopNowBtn">
+                        <span>Shop Now</span>
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+                            aria-hidden="true">
+                            <path d="M5 12h14M12 5l7 7-7 7" />
+                        </svg>
+                    </a>
+                    <a href="#features" class="btn btn-ghost">
+                        Learn More
+                    </a>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat">
+                        <span class="stat-value">12K+</span>
+                        <span class="stat-label">Happy Customers</span>
+                    </div>
+                    <div class="stat-divider" aria-hidden="true"></div>
+                    <div class="stat">
+                        <span class="stat-value">200+</span>
+                        <span class="stat-label">Premium Products</span>
+                    </div>
+                    <div class="stat-divider" aria-hidden="true"></div>
+                    <div class="stat">
+                        <span class="stat-value">4.9★</span>
+                        <span class="stat-label">Average Rating</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="hero-visual" aria-hidden="true">
+                <div class="hero-card-wrapper">
+                    <div class="floating-card card-main">
+                        <div class="card-img-placeholder hero-main-img">
+                            <div class="product-glow"></div>
+                            <svg class="hero-product-icon" viewBox="0 0 100 100" fill="none">
+                                <circle cx="50" cy="50" r="45" stroke="currentColor" stroke-width="2" opacity="0.15" />
+                                <path d="M30 55 Q50 20 70 55 Q85 80 50 85 Q15 80 30 55Z" fill="currentColor"
+                                    opacity="0.1" />
+                                <circle cx="50" cy="42" r="18" fill="currentColor" opacity="0.15" />
+                            </svg>
+                        </div>
+                        <div class="card-info">
+                            <span class="card-tag">Best Seller</span>
+                            <p class="card-name">ProAudio X1</p>
+                            <p class="card-price">$299</p>
+                        </div>
+                    </div>
+                    <div class="floating-card card-sm card-sm-1">
+                        <span class="card-sm-icon">⚡</span>
+                        <div>
+                            <p class="card-sm-title">Free Shipping</p>
+                            <p class="card-sm-sub">Orders over $99</p>
+                        </div>
+                    </div>
+                    <div class="floating-card card-sm card-sm-2">
+                        <span class="card-sm-icon">🛡️</span>
+                        <div>
+                            <p class="card-sm-title">2-Year Warranty</p>
+                            <p class="card-sm-sub">All products</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="scroll-indicator" aria-hidden="true">
+            <div class="scroll-mouse">
+                <div class="scroll-wheel"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== PRODUCTS ==================== -->
+    <section class="products" id="products" aria-label="Featured products">
+        <div class="section-container">
+            <div class="section-header">
+                <span class="section-tag">Handpicked For You</span>
+                <h2 class="section-title">Featured Products</h2>
+                <p class="section-subtitle">Explore our curated selection of premium gear, accessories, and lifestyle
+                    essentials.</p>
+            </div>
+
+            <div class="filter-bar" role="tablist" aria-label="Product categories">
+                <button class="filter-btn active" data-filter="all" role="tab" aria-selected="true">All</button>
+                <button class="filter-btn" data-filter="audio" role="tab" aria-selected="false">Audio</button>
+                <button class="filter-btn" data-filter="wearables" role="tab" aria-selected="false">Wearables</button>
+                <button class="filter-btn" data-filter="accessories" role="tab"
+                    aria-selected="false">Accessories</button>
+                <button class="filter-btn" data-filter="tech" role="tab" aria-selected="false">Tech</button>
+            </div>
+
+            <div class="products-grid" id="productsGrid" role="list">
+                <!-- Cards injected by JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== FEATURES ==================== -->
+    <section class="features" id="features" aria-label="Why choose NeoCommerce">
+        <div class="section-container">
+            <div class="section-header">
+                <span class="section-tag">Why NeoCommerce</span>
+                <h2 class="section-title">Built Different</h2>
+                <p class="section-subtitle">Everything you need for a seamless premium shopping experience.</p>
+            </div>
+
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon-wrap">🚀</div>
+                    <h3 class="feature-title">Lightning Fast</h3>
+                    <p class="feature-desc">Same-day dispatch on all in-stock items. Express delivery available
+                        nationwide.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon-wrap">🔒</div>
+                    <h3 class="feature-title">Secure Checkout</h3>
+                    <p class="feature-desc">Bank-level encryption on every transaction. Your data is always protected.
+                    </p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon-wrap">♻️</div>
+                    <h3 class="feature-title">Easy Returns</h3>
+                    <p class="feature-desc">30-day hassle-free returns. No questions asked, full refund guaranteed.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon-wrap">🌟</div>
+                    <h3 class="feature-title">Premium Quality</h3>
+                    <p class="feature-desc">Every product is handpicked, tested, and reviewed before it reaches you.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== CART SIDEBAR ==================== -->
+    <aside class="cart-sidebar" id="cartSidebar" role="dialog" aria-modal="true" aria-label="Shopping cart">
+        <div class="cart-overlay" id="cartOverlay" aria-hidden="true"></div>
+        <div class="cart-panel">
+            <div class="cart-header">
+                <h2 class="cart-title">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                        <circle cx="9" cy="21" r="1" />
+                        <circle cx="20" cy="21" r="1" />
+                        <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6" />
+                    </svg>
+                    Your Cart
+                </h2>
+                <button class="cart-close" id="cartClose" aria-label="Close cart">✕</button>
+            </div>
+
+            <div class="cart-body" id="cartBody">
+                <!-- Cart items injected by JS -->
+                <div class="cart-empty" id="cartEmpty">
+                    <div class="empty-icon">🛒</div>
+                    <p class="empty-title">Your cart is empty</p>
+                    <p class="empty-sub">Add some products to get started!</p>
+                    <button class="btn btn-primary" id="cartContinueShopping">Continue Shopping</button>
+                </div>
+            </div>
+
+            <div class="cart-footer" id="cartFooter" style="display:none;">
+                <div class="cart-summary">
+                    <div class="summary-row">
+                        <span>Subtotal</span>
+                        <span id="cartSubtotal">$0.00</span>
+                    </div>
+                    <div class="summary-row">
+                        <span>Shipping</span>
+                        <span class="shipping-free">FREE</span>
+                    </div>
+                    <div class="summary-row total">
+                        <span>Total</span>
+                        <span id="cartTotal">$0.00</span>
+                    </div>
+                </div>
+                <button class="btn btn-primary btn-full" id="checkoutBtn">
+                    Proceed to Checkout
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+                        <path d="M5 12h14M12 5l7 7-7 7" />
+                    </svg>
+                </button>
+                <button class="btn btn-ghost btn-full" id="clearCartBtn">Clear Cart</button>
+            </div>
+        </div>
+    </aside>
+
+    <!-- ==================== TOAST ==================== -->
+    <div class="toast" id="toast" role="alert" aria-live="polite"></div>
+
+    <!-- ==================== FOOTER ==================== -->
+    <footer class="footer" id="footer" role="contentinfo">
+        <div class="footer-container">
+            <div class="footer-brand">
+                <a href="#" class="nav-logo">
+                    <span class="logo-icon">◈</span>
+                    <span class="logo-text">NeoCommerce</span>
+                </a>
+                <p class="footer-tagline">Modern shopping for the modern world. Quality, curated, delivered.</p>
+                <div class="social-links">
+                    <a href="#" class="social-link" aria-label="Twitter">
+                        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                            <path
+                                d="M22 4s-.7 2.1-2 3.4c1.6 10-9.4 17.3-18 11.6 2.2.1 4.4-.6 6-2C3 15.5.5 9.6 3 5c2.2 2.6 5.6 4.1 9 4-.9-4.2 4-6.6 7-3.8 1.1 0 3-1.2 3-1.2z" />
+                        </svg>
+                    </a>
+                    <a href="#" class="social-link" aria-label="Instagram">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                            <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
+                            <circle cx="12" cy="12" r="4" />
+                            <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none" />
+                        </svg>
+                    </a>
+                    <a href="#" class="social-link" aria-label="LinkedIn">
+                        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                            <path
+                                d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6zM2 9h4v12H2z" />
+                            <circle cx="4" cy="4" r="2" />
+                        </svg>
+                    </a>
+                    <a href="#" class="social-link" aria-label="YouTube">
+                        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                            <path
+                                d="M22.54 6.42a2.78 2.78 0 0 0-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46a2.78 2.78 0 0 0-1.95 1.96A29 29 0 0 0 1 12a29 29 0 0 0 .46 5.58 2.78 2.78 0 0 0 1.95 1.95C5.12 20 12 20 12 20s6.88 0 8.59-.47a2.78 2.78 0 0 0 1.95-1.95A29 29 0 0 0 23 12a29 29 0 0 0-.46-5.58zM9.75 15.02V8.98L15.5 12l-5.75 3.02z" />
+                        </svg>
+                    </a>
+                </div>
+            </div>
+
+            <div class="footer-links-col">
+                <h3 class="footer-heading">Quick Links</h3>
+                <ul class="footer-links" role="list">
+                    <li><a href="#home" class="footer-link">Home</a></li>
+                    <li><a href="#products" class="footer-link">Products</a></li>
+                    <li><a href="#features" class="footer-link">Features</a></li>
+                    <li><a href="#" class="footer-link">New Arrivals</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-links-col">
+                <h3 class="footer-heading">Support</h3>
+                <ul class="footer-links" role="list">
+                    <li><a href="#" class="footer-link">FAQs</a></li>
+                    <li><a href="#" class="footer-link">Shipping Info</a></li>
+                    <li><a href="#" class="footer-link">Returns Policy</a></li>
+                    <li><a href="#" class="footer-link">Track Order</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-links-col">
+                <h3 class="footer-heading">Contact</h3>
+                <ul class="footer-links" role="list">
+                    <li><a href="mailto:hello@neocommerce.com" class="footer-link">hello@neocommerce.com</a></li>
+                    <li><a href="tel:+18001234567" class="footer-link">+1 800 123 4567</a></li>
+                    <li><span class="footer-link no-link">Mon–Sat 9am – 6pm EST</span></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>© 2026 NeoCommerce. All rights reserved.</p>
+            <div class="footer-bottom-links">
+                <a href="#" class="footer-link">Privacy Policy</a>
+                <a href="#" class="footer-link">Terms of Service</a>
+                <a href="#" class="footer-link">Cookie Settings</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
